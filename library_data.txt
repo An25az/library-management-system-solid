@@ -1,0 +1,10 @@
+PROJECT1_SOLID_V1
+4 2 2
+"B01" "OOP" "Go4" ""
+"B02" "Why Is My Code Not Working" "Anas Mohsin" ""
+"B03" "Charlie & chocolate factory" "Roahl Dahl" ""
+"B04" "Harry potter" "JK Rowling" ""
+"U1" "Anas Mohsin" "anas@email.com"
+"U2" "Maxen Briggs" "max@email.com"
+"1" "BORROW" "B01" "U1"
+"3" "RETURN" "B01" "U1"
